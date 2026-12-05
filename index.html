@@ -296,6 +296,8 @@
   .platform-card h3{font-family:'Inter',sans-serif; font-size:22px; font-weight:700; color:var(--text-dark);}
   .platform-card p{color:#555; font-size:15px;}
   .platform-card .btn{align-self:flex-start; margin-top:8px;}
+  .paused-tag{display:inline-block; margin-left:8px; padding:2px 10px; border-radius:999px; background:#e5e5e5; color:#555; font-size:13px; font-weight:700; vertical-align:middle;}
+  .paused-btn{opacity:.55; cursor:default; pointer-events:none;}
 
   /* ---------- STORY SCROLL ---------- */
   #story{background:var(--navy); color:var(--white);}
@@ -730,21 +732,21 @@
     <div class="card-grid">
       <div class="platform-card fade-in">
         <span class="stage-badge" style="background:var(--red);">Crisis</span>
-        <h3>TentCity</h3>
+        <h3>TentCity <span class="paused-tag">Paused</span></h3>
         <p>A free resource directory connecting people in crisis to shelters, food, and emergency services near them.</p>
-        <a href="https://tentcity.app" target="_blank" rel="noopener" class="btn btn-dark-outline">Visit TentCity</a>
+        <span class="btn btn-dark-outline paused-btn">Paused for now</span>
       </div>
       <div class="platform-card fade-in">
         <span class="stage-badge" style="background:var(--gold); color:var(--navy);">Stabilization</span>
-        <h3>BridgeWork</h3>
+        <h3>BridgeWork <span class="paused-tag">Paused</span></h3>
         <p>A same-day task marketplace helping people in hardship earn cash today — no background check required.</p>
-        <a href="https://bridgework.life" target="_blank" rel="noopener" class="btn btn-dark-outline">Visit BridgeWork</a>
+        <span class="btn btn-dark-outline paused-btn">Paused for now</span>
       </div>
       <div class="platform-card fade-in">
         <span class="stage-badge" style="background:var(--green);">Reintegration</span>
-        <h3>OSAAT</h3>
+        <h3>OSAAT <span class="paused-tag">Paused</span></h3>
         <p>A reintegration platform that rewards people with real cash for hitting life milestones and rebuilding.</p>
-        <a href="https://www.osaat.tech" target="_blank" rel="noopener" class="btn btn-dark-outline">Learn More</a>
+        <span class="btn btn-dark-outline paused-btn">Paused for now</span>
       </div>
       <div class="platform-card fade-in">
         <span class="stage-badge" style="background:var(--navy);">Infrastructure</span>
